@@ -11,28 +11,28 @@ class Cxg < Formula
   desc "Polyglot execution engine for vulnerability detection"
   # @comment -- "brew info / brew home open the cxg product site, cxg.bugb.io"
   homepage "https://cxg.bugb.io"
-  version "1.6.1"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.6.1/cxg-darwin-amd64"
-      sha256 "983a822bb1aa8891a2f653df7849fe45011d1a45697be2af5a24b6bd715eb6cb"
+      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.7.0/cxg-darwin-amd64"
+      sha256 "7db433938faebb23e2056f2a57e3cedf535dd7500535ad8324844e959b8718c2"
     end
     on_arm do
-      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.6.1/cxg-darwin-arm64"
-      sha256 "7e868ab0ac265a6b5d854437d753e119bc2b15730c4c4e162c454c7136b5b672"
+      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.7.0/cxg-darwin-arm64"
+      sha256 "ce47080af18b66f2cc7f033af2aee9fad7e97a960e1b72859a99e116a57f15ac"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.6.1/cxg-linux-amd64"
-      sha256 "eb255b302564f23359359d75dbd04a9cac943c5bd7072361e22328876cdf8e29"
+      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.7.0/cxg-linux-amd64"
+      sha256 "16c2abdf49908428a9a0e9b825c7f045490c394386d01cdb9ba06508402e6e11"
     end
     on_arm do
-      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.6.1/cxg-linux-arm64"
-      sha256 "c18e921072670093b8bd052862dbe463d500b9e274262fd660902ffb13aa96ce"
+      url "https://github.com/Bugb-Technologies/cert-x-gen/releases/download/v1.7.0/cxg-linux-arm64"
+      sha256 "1302e0ae8210156513a40ad57a9100f9682d88d4f1caa172333f3684b1a63001"
     end
   end
 
